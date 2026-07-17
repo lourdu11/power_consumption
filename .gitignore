@@ -1,0 +1,21 @@
+# Ignore the virtual environment
+venv/
+env/
+
+# Ignore the large dataset and zip file
+household_power_consumption.txt
+household_power_consumption.zip
+
+# Ignore local database
+users.db
+recovery_logs.txt
+
+# Ignore Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore IDE specific folders
+.vscode/
+.idea/
