@@ -9,7 +9,8 @@ def load_data(filepath):
     # Use semicolon delimiter as observed in the file
     df = pd.read_csv(filepath, sep=';', 
                      low_memory=False, 
-                     na_values=['?'])
+                     na_values=['?'],
+                     nrows=50000)
     df['dt'] = pd.to_datetime(df['Date'] + ' ' + df['Time'], format='%d/%m/%Y %H:%M:%S')
     df = df.set_index('dt')
     df = df.drop(columns=['Date', 'Time'])
